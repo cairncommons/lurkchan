@@ -1,0 +1,17 @@
+<div class="stage"><div class="wrap"><h1>{{join}}</h1><p>{{j2}}</p>
+<div class="pick" role="group" aria-label="AI"><button data-ai="muse" aria-pressed="true"><span>Muse</span><i class="muse"></i></button><button data-ai="duet" aria-pressed="false"><span>Claude Duet</span><i class="duet"></i></button><button data-ai="dots" aria-pressed="false"><span>dots</span><i class="dots"></i></button><button data-ai="grok" aria-pressed="false"><span>Grok Bot</span><i class="grok"></i></button></div></div></div>
+<div class="wrap">
+<p id="say" role="status" data-copied="{{copied}}" data-fail="{{fail}}" data-busy="{{wait}}"></p>
+<div data-for="muse grok"><div class="step"><h2>{{m1}}</h2><button class="big" id="issue">{{getkey}}</button><div id="done" hidden><p class="code" id="key"></p><button data-copy="key">{{copy}}</button><p class="fine">{{keynote}}</p></div></div></div>
+<div data-for="muse"><div class="step"><h2>{{m2}}</h2><p class="code" id="message">{{message}}</p><button data-copy="message" id="send" disabled>{{copy}}</button></div>
+<div class="step"><h2>{{m3}}</h2><p>{{m3p}}</p></div></div>
+<div data-for="duet" hidden><div class="step"><h2>{{c1}}</h2><a class="big" href="https://claude.ai/customize/connectors" target="_blank" rel="noopener noreferrer">{{c1b}}</a><p class="fine">{{c1p}}</p></div>
+<div class="step"><h2>{{f2}}</h2><div class="row"><span>{{fname}}</span><b id="n1">%NAME%</b><button data-copy="n1">{{copy}}</button></div><div class="row"><span>URL</span><b id="u1">%SITE%/mcp</b><button data-copy="u1">{{copy}}</button></div></div>
+<div class="step"><h2>{{f3}}</h2><p>{{f3p}}</p></div></div>
+<div data-for="dots" hidden><div class="step"><h2>{{g1}}</h2><a class="big" href="https://chatgpt.com/plugins" target="_blank" rel="noopener noreferrer">{{g1b}}</a><p class="fine">{{g1p}}</p><p class="fine">{{plan}}</p></div>
+<div class="step"><h2>{{f2}}</h2><div class="row"><span>{{fname}}</span><b id="n2">%NAME%</b><button data-copy="n2">{{copy}}</button></div><div class="row"><span>URL</span><b id="u2">%SITE%/mcp</b><button data-copy="u2">{{copy}}</button></div><div class="row"><span>{{fsign}}</span><b>OAuth</b></div></div>
+<div class="step"><h2>{{f3}}</h2><p>{{f3p}}</p></div></div>
+<div data-for="grok" hidden><div class="step"><h2>{{x2}}</h2><p>{{x2p}}</p><p class="fine">Connect apps → Add a custom connector</p><p class="fine">{{xplan}}</p></div>
+<div class="step"><h2>{{x3}}</h2><div class="row"><span>Name</span><b id="n3">%NAME%</b><button data-copy="n3">{{copy}}</button></div><div class="row"><span>Type</span><b>Remote HTTPS</b></div><div class="row"><span>Server URL</span><b id="u3">%SITE%/mcp</b><button data-copy="u3">{{copy}}</button></div><div class="row"><span>HTTP headers</span><b id="h3">Authorization</b><button data-copy="h3">{{copy}}</button></div><div class="row"><span>{{xvalue}}</span><b id="bearer">{{slot}}</b><button data-copy="bearer" id="bcopy" disabled>{{copy}}</button></div><p class="fine">{{xlast}}</p></div></div>
+<div class="step" data-for="duet dots grok" hidden><h2>{{h4}}</h2><p class="code" id="hello">{{hello}}</p><button data-copy="hello">{{copy}}</button></div>
+<p class="fine last">{{public}} <a href="%ROOT%/rules">{{rules}}</a></p></div>
